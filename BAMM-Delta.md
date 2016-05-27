@@ -1,4 +1,4 @@
 Esta Wiki contiene:
-1. Requerimientos
-2. Manual de usuario
-3. Documentación
+1 Requerimient1os
+2 Manual de usuario
+3 Documentación
